@@ -2,8 +2,6 @@
 
 An agentic AI workflow that runs a job search end to end. It pulls job alerts, searches company career pages, filters and scores each role against a master CV, and prepares a daily apply sheet for the strongest matches. A human reviews everything before anything is submitted.
 
-Built with Claude, without writing a single line of code.
-
 ![Architecture of the AI job-search agent](assets/architecture.png)
 
 ## How it works
